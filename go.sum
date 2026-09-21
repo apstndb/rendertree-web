@@ -6,8 +6,8 @@ github.com/apstndb/go-tabwrap v0.1.3 h1:5lO2M7Zl5NOus4cve0tu58j3txnNRAEd9MAsFitD
 github.com/apstndb/go-tabwrap v0.1.3/go.mod h1:duMNZZhNjqj/VXR2AXJN1MWko2RyIytSP1NJyhMmUV4=
 github.com/apstndb/protoyaml v0.1.1 h1:qCxi4l6twinpF+tM3qXG2qeRq6OmIklWK+LWtuM1eBk=
 github.com/apstndb/protoyaml v0.1.1/go.mod h1:bsZCSj3nYZKfLiKRogOxuUjlURUOJpBb+G5f1b3g5Fc=
-github.com/apstndb/spannerplan v0.3.0 h1:EKB9Iw5iCloWoJXIFUxh93zXIO6NqoAld9fnzzkL/UA=
-github.com/apstndb/spannerplan v0.3.0/go.mod h1:zVUS187Z4DGaJekIBt2E1JYb9UMKQ7s5ZZo3HOr522E=
+github.com/apstndb/spannerplan v0.3.2 h1:gOM0WK2nfK1umfDN5yyQXQ20WUkI6FCXLzlMoDAdcnE=
+github.com/apstndb/spannerplan v0.3.2/go.mod h1:zVUS187Z4DGaJekIBt2E1JYb9UMKQ7s5ZZo3HOr522E=
 github.com/apstndb/spannerplanviz v0.11.0 h1:vtOZVIuPF9Hm1SFf7dkseXhC/1xM6B4a2H5dRTd4OxQ=
 github.com/apstndb/spannerplanviz v0.11.0/go.mod h1:dpTPxIjSGmNpe5UqV9Nfc67Tx625Z439G/ReqRjE63s=
 github.com/cespare/xxhash/v2 v2.3.0 h1:UL815xU9SqsFlibzuggzjXhog7bL6oX9BbNZnL2UFvs=
