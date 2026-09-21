@@ -3,7 +3,7 @@ module github.com/apstndb/rendertree-web
 go 1.25.0
 
 require (
-	github.com/apstndb/spannerplan v0.3.0
+	github.com/apstndb/spannerplan v0.3.2
 	github.com/apstndb/spannerplanviz v0.11.0
 )
 
